@@ -1,3 +1,4 @@
+export const dynamic = "force-dynamic";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getDb } from "@/lib/db";
@@ -19,7 +20,7 @@ const levelColors: Record<string, string> = {
 export default async function CoachesPage() {
   let allCoaches: typeof coaches.$inferSelect[] = [];
   try {
-    allCoaches = await db.select().from(coaches).orderBy(asc(coaches.order));
+    allCoaches = await getDb().select().from(coaches).orderBy(asc(coaches.order));
   } catch {
     // DB not yet configured
   }

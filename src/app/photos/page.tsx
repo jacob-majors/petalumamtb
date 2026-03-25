@@ -1,3 +1,4 @@
+export const dynamic = "force-dynamic";
 import type { Metadata } from "next";
 import { getDb } from "@/lib/db";
 import { photos } from "@/lib/schema";
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
 export default async function PhotosPage() {
   let allPhotos: typeof photos.$inferSelect[] = [];
   try {
-    allPhotos = await db.select().from(photos).orderBy(asc(photos.order));
+    allPhotos = await getDb().select().from(photos).orderBy(asc(photos.order));
   } catch {
     // DB not yet configured — show empty state
   }

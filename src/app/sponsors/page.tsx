@@ -1,3 +1,4 @@
+export const dynamic = "force-dynamic";
 import type { Metadata } from "next";
 import { getDb } from "@/lib/db";
 import { sponsors } from "@/lib/schema";
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 export default async function SponsorsPage() {
   let allSponsors: typeof sponsors.$inferSelect[] = [];
   try {
-    allSponsors = await db.select().from(sponsors).orderBy(desc(sponsors.year), asc(sponsors.order));
+    allSponsors = await getDb().select().from(sponsors).orderBy(desc(sponsors.year), asc(sponsors.order));
   } catch {
     // DB not configured
   }

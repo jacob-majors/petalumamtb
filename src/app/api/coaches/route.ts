@@ -6,7 +6,7 @@ import { asc } from "drizzle-orm";
 
 export async function GET() {
   try {
-    const data = await db.select().from(coaches).orderBy(asc(coaches.order));
+    const data = await getDb().select().from(coaches).orderBy(asc(coaches.order));
     return NextResponse.json(data);
   } catch (e) {
     return NextResponse.json({ error: "DB not configured" }, { status: 500 });
