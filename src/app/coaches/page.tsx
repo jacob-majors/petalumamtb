@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { db } from "@/lib/db";
+import { getDb } from "@/lib/db";
 import { coaches } from "@/lib/schema";
 import { asc } from "drizzle-orm";
 import ScrollReveal from "@/components/scroll-reveal";
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 const levelColors: Record<string, string> = {
   "Level 1": "bg-[#3d2e1a] text-[#c4875a] border-[#c4875a]/30",
   "Level 2": "bg-[#0a1220] text-[#5a9ec4] border-[#5a9ec4]/30",
-  "Level 3": "bg-[#120a00] text-[#F5A623] border-[#F5A623]/30",
+  "Level 3": "bg-[#120a00] text-[#F5A800] border-[#F5A800]/30",
 };
 
 export default async function CoachesPage() {
@@ -27,7 +27,7 @@ export default async function CoachesPage() {
   return (
     <div className="min-h-screen pt-16">
       {/* Header */}
-      <div className="relative bg-gradient-to-b from-[#1a1a1a] to-[#111111] py-24 overflow-hidden">
+      <div className="relative bg-gradient-to-b from-[#160A00] to-[#0E0A06] py-24 overflow-hidden">
         <div className="absolute inset-0 opacity-5"
           style={{
             backgroundImage: `repeating-linear-gradient(45deg, #5a9ec4 0, #5a9ec4 1px, transparent 0, transparent 50%)`,
@@ -54,9 +54,9 @@ export default async function CoachesPage() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {allCoaches.map((coach, i) => (
               <ScrollReveal key={coach.id} delay={i * 80}>
-                <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl overflow-hidden hover:border-white/10 transition-all duration-300 group h-full flex flex-col">
+                <div className="bg-[#160A00] border border-white/5 rounded-2xl overflow-hidden hover:border-white/10 transition-all duration-300 group h-full flex flex-col">
                   {/* Photo */}
-                  <div className="relative h-56 bg-[#111111] overflow-hidden">
+                  <div className="relative h-56 bg-[#0E0A06] overflow-hidden">
                     {coach.imageUrl ? (
                       <Image
                         src={coach.imageUrl}
@@ -67,12 +67,12 @@ export default async function CoachesPage() {
                       />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center">
-                        <div className="w-20 h-20 rounded-full bg-[#D4830A]/20 flex items-center justify-center text-3xl font-black text-[#D4830A]">
+                        <div className="w-20 h-20 rounded-full bg-[#E85D04]/20 flex items-center justify-center text-3xl font-black text-[#E85D04]">
                           {coach.name[0]}
                         </div>
                       </div>
                     )}
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#1a1a1a] to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#160A00] to-transparent" />
                   </div>
 
                   <div className="p-6 flex flex-col flex-1">
@@ -97,7 +97,7 @@ export default async function CoachesPage() {
 
         {/* NICA info */}
         <ScrollReveal>
-          <div className="mt-16 bg-[#1a1a1a] border border-white/5 rounded-2xl p-8">
+          <div className="mt-16 bg-[#160A00] border border-white/5 rounded-2xl p-8">
             <h3 className="text-lg font-black text-white mb-3">Want to Coach?</h3>
             <p className="text-white/50 text-sm leading-relaxed mb-4">
               Petaluma Composite is 100% volunteer-run. Parents and community members are welcome to become
@@ -106,7 +106,7 @@ export default async function CoachesPage() {
             </p>
             <a
               href="mailto:amajors@petalumamtb.org"
-              className="inline-flex items-center gap-2 text-[#F5A623] font-semibold text-sm hover:underline"
+              className="inline-flex items-center gap-2 text-[#F5A800] font-semibold text-sm hover:underline"
             >
               Contact Coach Aaron →
             </a>

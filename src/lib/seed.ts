@@ -1,6 +1,6 @@
 import { config } from "dotenv";
 config({ path: ".env.local" });
-import { db } from "./db";
+import { getDb } from "./db";
 import { coaches, sponsors, photos } from "./schema";
 import { sql } from "drizzle-orm";
 
@@ -8,7 +8,7 @@ async function seed() {
   console.log("Creating tables...");
 
   // Create tables if they don't exist
-  await db.run(sql`
+  await getDb().run(sql`
     CREATE TABLE IF NOT EXISTS coaches (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       name TEXT NOT NULL,
@@ -21,7 +21,7 @@ async function seed() {
     )
   `);
 
-  await db.run(sql`
+  await getDb().run(sql`
     CREATE TABLE IF NOT EXISTS sponsors (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       name TEXT NOT NULL,
@@ -33,7 +33,7 @@ async function seed() {
     )
   `);
 
-  await db.run(sql`
+  await getDb().run(sql`
     CREATE TABLE IF NOT EXISTS photos (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       caption TEXT NOT NULL,
@@ -48,8 +48,8 @@ async function seed() {
   console.log("Seeding database...");
 
   // Coaches
-  await db.delete(coaches);
-  await db.insert(coaches).values([
+  await getDb().delete(coaches);
+  await getDb().insert(coaches).values([
     {
       name: "Aaron Majors",
       level: "Level 3",
@@ -116,8 +116,8 @@ async function seed() {
   ]);
 
   // Sponsors
-  await db.delete(sponsors);
-  await db.insert(sponsors).values([
+  await getDb().delete(sponsors);
+  await getDb().insert(sponsors).values([
     { name: "Ohzone Inc", year: 2025, websiteUrl: "https://www.ohzoneinc.com/", order: 1 },
     { name: "Wasden Clay Works", year: 2025, websiteUrl: "https://www.instagram.com/wasden_clay_works/", order: 2 },
     { name: "Trails Alliance", year: 2025, websiteUrl: "https://trailsalliance.org/", order: 3 },
@@ -130,7 +130,7 @@ async function seed() {
   ]);
 
   // Photos — empty by default, real team photos should be added via the upload form
-  await db.delete(photos);
+  await getDb().delete(photos);
 
   console.log("Seed complete.");
   process.exit(0);

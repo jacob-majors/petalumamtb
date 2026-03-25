@@ -1,82 +1,59 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #F5A623;
-  --color-primary-dark: #D4830A;
-  --color-primary-light: #F7BA55;
-  --color-bg: #111111;
-  --color-surface: #1a1a1a;
-  --color-card: #222222;
-  --color-border: rgba(255,255,255,0.08);
+  /* Jersey-exact palette */
+  --color-orange:       #E85D04;
+  --color-orange-dark:  #CC3B00;
+  --color-orange-deep:  #A02800;
+  --color-gold:         #F5A800;
+  --color-gold-light:   #F5C842;
+  --color-cream:        #F2C078;
+  --color-earth:        #7A3010;
+  --color-earth-deep:   #3D1500;
+
+  /* Surface scale */
+  --color-bg:       #0E0A06;
+  --color-surface:  #1A1208;
+  --color-card:     #221808;
+  --color-border:   rgba(245, 168, 0, 0.12);
 
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-/* All custom resets go inside @layer base so they don't override Tailwind utilities */
 @layer base {
-  * {
-    box-sizing: border-box;
-  }
+  * { box-sizing: border-box; }
 
-  html {
-    scroll-behavior: smooth;
-  }
+  html { scroll-behavior: smooth; }
 
   body {
-    background-color: #111111;
-    color: #f0ece4;
+    background-color: #0E0A06;
+    color: #F2EDE4;
     font-family: var(--font-geist-sans), system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
 
   ::selection {
-    background-color: #F5A623;
-    color: #111111;
+    background-color: #E85D04;
+    color: #fff;
   }
 
-  ::-webkit-scrollbar {
-    width: 6px;
-  }
-  ::-webkit-scrollbar-track {
-    background: #111111;
-  }
-  ::-webkit-scrollbar-thumb {
-    background: #333333;
-    border-radius: 3px;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: #F5A623;
-  }
-}
-
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(24px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.animate-fade-up {
-  animation: fadeUp 0.5s ease forwards;
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: #0E0A06; }
+  ::-webkit-scrollbar-thumb { background: #3D1500; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #E85D04; }
 }
 
 @keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
 }
 
 .skeleton {
-  background: linear-gradient(
-    90deg,
-    #1a1a1a 25%,
-    #2a2a2a 50%,
-    #1a1a1a 75%
-  );
+  background: linear-gradient(90deg, #1a1208 25%, #2a1e08 50%, #1a1208 75%);
   background-size: 200% 100%;
   animation: shimmer 1.5s infinite;
 }
+
+/* Rolling hills SVG clip path helper */
+.hills-clip { overflow: hidden; }

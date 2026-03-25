@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { db } from "@/lib/db";
+import { getDb } from "@/lib/db";
 import { photos } from "@/lib/schema";
 import { asc } from "drizzle-orm";
 import PhotoGrid from "@/components/photo-grid";
@@ -20,7 +20,7 @@ export default async function PhotosPage() {
   return (
     <div className="min-h-screen pt-16">
       {/* Header */}
-      <div className="relative bg-gradient-to-b from-[#1a1a2e] to-[#111111] py-24 overflow-hidden">
+      <div className="relative bg-gradient-to-b from-[#1a1a2e] to-[#0E0A06] py-24 overflow-hidden">
         <div className="absolute inset-0 opacity-5"
           style={{
             backgroundImage: `repeating-linear-gradient(-45deg, #5a7ec4 0, #5a7ec4 1px, transparent 0, transparent 50%)`,
@@ -38,7 +38,7 @@ export default async function PhotosPage() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-16">
         {/* YouTube channel */}
-        <div className="flex items-center gap-4 bg-[#1a1a1a] border border-white/5 rounded-2xl p-5 mb-12">
+        <div className="flex items-center gap-4 bg-[#160A00] border border-white/5 rounded-2xl p-5 mb-12">
           <div className="w-10 h-10 bg-red-600/20 rounded-xl flex items-center justify-center flex-shrink-0">
             <svg className="w-5 h-5 text-red-500" viewBox="0 0 24 24" fill="currentColor">
               <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
@@ -70,7 +70,7 @@ export default async function PhotosPage() {
             href="https://forms.gle/9TKPmTBA4UeRoyEB6"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-xs text-[#F5A623] border border-[#F5A623]/30 hover:border-[#F5A623]/60 px-3 py-1.5 rounded-lg transition-colors"
+            className="text-xs text-[#F5A800] border border-[#F5A800]/30 hover:border-[#F5A800]/60 px-3 py-1.5 rounded-lg transition-colors"
           >
             + Upload Photos
           </a>

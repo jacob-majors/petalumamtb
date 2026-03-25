@@ -16,10 +16,10 @@ const schedule = [
 export default function CalendarPage() {
   return (
     <div className="min-h-screen pt-16">
-      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#111111] py-20">
+      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#0E0A06] py-20">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <Link href="/parents" className="text-xs text-white/30 hover:text-white/60 mb-4 inline-flex items-center gap-1 transition-colors">← Parents Hub</Link>
-          <p className="text-xs font-semibold text-[#F5A623] uppercase tracking-widest mb-3">2025 Season</p>
+          <p className="text-xs font-semibold text-[#F5A800] uppercase tracking-widest mb-3">2025 Season</p>
           <h1 className="text-4xl sm:text-5xl font-black text-white mb-4">Calendar</h1>
           <p className="text-white/50">Season overview December 2024 through May 2025.</p>
         </div>
@@ -28,7 +28,7 @@ export default function CalendarPage() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16">
         {/* Regular schedule */}
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6 mb-10">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6 mb-10">
             <h2 className="font-black text-white mb-4">Regular Practice Schedule</h2>
             <div className="grid sm:grid-cols-2 gap-3">
               {[
@@ -37,9 +37,9 @@ export default function CalendarPage() {
                 { day: "Tuesday", time: "Optional", loc: "Extra session" },
                 { day: "Thursday", time: "Optional", loc: "Extra session" },
               ].map((s) => (
-                <div key={s.day} className="bg-[#111111] rounded-xl p-4">
+                <div key={s.day} className="bg-[#0E0A06] rounded-xl p-4">
                   <p className="font-bold text-white">{s.day}</p>
-                  <p className="text-[#F5A623] text-sm font-semibold">{s.time}</p>
+                  <p className="text-[#F5A800] text-sm font-semibold">{s.time}</p>
                   <p className="text-white/30 text-xs mt-0.5">{s.loc}</p>
                 </div>
               ))}
@@ -51,9 +51,9 @@ export default function CalendarPage() {
         <div className="space-y-4">
           {schedule.map((month, i) => (
             <ScrollReveal key={month.month} delay={i * 60}>
-              <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl overflow-hidden">
+              <div className="bg-[#160A00] border border-white/5 rounded-2xl overflow-hidden">
                 <div className="px-6 py-4 border-b border-white/5 flex items-center gap-3">
-                  <span className="w-2 h-2 bg-[#F5A623] rounded-full" />
+                  <span className="w-2 h-2 bg-[#F5A800] rounded-full" />
                   <h3 className="font-black text-white">{month.month}</h3>
                 </div>
                 <ul className="divide-y divide-white/5">
@@ -72,7 +72,7 @@ export default function CalendarPage() {
         <ScrollReveal>
           <p className="text-center text-white/30 text-xs mt-10">
             Exact race locations and dates are announced by the NorCal League.
-            Follow <a href="https://www.instagram.com/petalumamtb/" target="_blank" rel="noopener noreferrer" className="text-[#F5A623] hover:underline">@petalumamtb</a> for updates.
+            Follow <a href="https://www.instagram.com/petalumamtb/" target="_blank" rel="noopener noreferrer" className="text-[#F5A800] hover:underline">@petalumamtb</a> for updates.
           </p>
         </ScrollReveal>
       </div>

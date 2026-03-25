@@ -188,7 +188,7 @@ function LazyPhoto({
     >
       <button
         onClick={onClick}
-        className="group relative w-full rounded-2xl overflow-hidden bg-[#1a1a1a] block"
+        className="group relative w-full rounded-2xl overflow-hidden bg-[#160A00] block"
       >
         {!loaded && <div className="skeleton absolute inset-0 rounded-2xl" style={{ minHeight: "200px" }} />}
         {visible && (

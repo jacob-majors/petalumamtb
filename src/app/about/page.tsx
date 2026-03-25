@@ -48,7 +48,7 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen pt-16">
       {/* Header */}
-      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#111111] py-24 overflow-hidden">
+      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#0E0A06] py-24 overflow-hidden">
         <div className="absolute inset-0 opacity-5"
           style={{
             backgroundImage: `repeating-linear-gradient(45deg, #F5A623 0, #F5A623 1px, transparent 0, transparent 50%)`,
@@ -56,7 +56,7 @@ export default function AboutPage() {
           }}
         />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
-          <p className="text-xs font-semibold text-[#F5A623] uppercase tracking-widest mb-3">Since 2004</p>
+          <p className="text-xs font-semibold text-[#F5A800] uppercase tracking-widest mb-3">Since 2004</p>
           <h1 className="text-4xl sm:text-6xl font-black text-white mb-5">Our Story</h1>
           <p className="text-lg text-white/50 max-w-2xl leading-relaxed">
             From a small bike club at Casa Grande High to a full NICA team with 7 coaches — two decades of
@@ -68,8 +68,8 @@ export default function AboutPage() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-20">
         {/* Mission */}
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-3xl p-8 sm:p-12 mb-20">
-            <p className="text-xs font-semibold text-[#F5A623] uppercase tracking-widest mb-4">Mission</p>
+          <div className="bg-[#160A00] border border-white/5 rounded-3xl p-8 sm:p-12 mb-20">
+            <p className="text-xs font-semibold text-[#F5A800] uppercase tracking-widest mb-4">Mission</p>
             <blockquote className="text-2xl sm:text-3xl font-black text-white leading-tight">
               &ldquo;Building strong body, mind, character and community through inclusive interscholastic cycling.&rdquo;
             </blockquote>
@@ -77,7 +77,7 @@ export default function AboutPage() {
               {["Fun", "Inclusivity", "Equity", "Respect", "Community"].map((v) => (
                 <span
                   key={v}
-                  className="px-3 py-1 bg-[#D4830A]/20 border border-[#D4830A]/30 rounded-full text-xs font-semibold text-[#F5A623] uppercase tracking-wider"
+                  className="px-3 py-1 bg-[#E85D04]/20 border border-[#E85D04]/30 rounded-full text-xs font-semibold text-[#F5A800] uppercase tracking-wider"
                 >
                   {v}
                 </span>
@@ -92,19 +92,19 @@ export default function AboutPage() {
         </ScrollReveal>
         <div className="relative">
           {/* Vertical line */}
-          <div className="absolute left-[19px] top-0 bottom-0 w-px bg-gradient-to-b from-[#D4830A] via-[#D4830A]/30 to-transparent" />
+          <div className="absolute left-[19px] top-0 bottom-0 w-px bg-gradient-to-b from-[#E85D04] via-[#E85D04]/30 to-transparent" />
 
           <div className="space-y-10">
             {timeline.map((item, i) => (
               <ScrollReveal key={item.year} delay={i * 80}>
                 <div className="flex gap-6">
                   {/* Dot */}
-                  <div className="flex-shrink-0 w-10 h-10 bg-[#1a1a1a] border-2 border-[#D4830A] rounded-full flex items-center justify-center z-10">
-                    <div className="w-2 h-2 bg-[#F5A623] rounded-full" />
+                  <div className="flex-shrink-0 w-10 h-10 bg-[#160A00] border-2 border-[#E85D04] rounded-full flex items-center justify-center z-10">
+                    <div className="w-2 h-2 bg-[#F5A800] rounded-full" />
                   </div>
                   <div className="pb-4">
                     <div className="flex items-center gap-3 mb-1.5">
-                      <span className="text-[#F5A623] font-black text-lg">{item.year}</span>
+                      <span className="text-[#F5A800] font-black text-lg">{item.year}</span>
                       <span className="text-white font-bold">{item.title}</span>
                     </div>
                     <p className="text-white/50 text-sm leading-relaxed">{item.desc}</p>
@@ -123,7 +123,7 @@ export default function AboutPage() {
               { label: "Region", value: "Repack", sub: "Sonoma County area" },
               { label: "Location", value: "Petaluma, CA", sub: "Practices at Helen Putnam & Annadel" },
             ].map((item) => (
-              <div key={item.label} className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6 text-center">
+              <div key={item.label} className="bg-[#160A00] border border-white/5 rounded-2xl p-6 text-center">
                 <p className="text-xs text-white/30 uppercase tracking-widest mb-2">{item.label}</p>
                 <p className="text-xl font-black text-white mb-1">{item.value}</p>
                 <p className="text-xs text-white/40">{item.sub}</p>
@@ -137,15 +137,15 @@ export default function AboutPage() {
           <div className="mt-16">
             <h3 className="text-lg font-black text-white mb-4">Related Programs in Sonoma County</h3>
             <div className="grid sm:grid-cols-2 gap-4">
-              <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-5">
-                <p className="text-xs text-[#F5A623] font-semibold uppercase tracking-widest mb-3">Sonoma County Teams</p>
+              <div className="bg-[#160A00] border border-white/5 rounded-2xl p-5">
+                <p className="text-xs text-[#F5A800] font-semibold uppercase tracking-widest mb-3">Sonoma County Teams</p>
                 <ul className="space-y-1.5 text-sm text-white/60">
                   <li>Annadel Composite</li>
                   <li>West County MTB</li>
                 </ul>
               </div>
-              <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-5">
-                <p className="text-xs text-[#F5A623] font-semibold uppercase tracking-widest mb-3">Younger Riders & All Girls</p>
+              <div className="bg-[#160A00] border border-white/5 rounded-2xl p-5">
+                <p className="text-xs text-[#F5A800] font-semibold uppercase tracking-widest mb-3">Younger Riders & All Girls</p>
                 <ul className="space-y-1.5 text-sm text-white/60">
                   <li>Blue-Tailed Skinks</li>
                   <li>Little Bellas</li>

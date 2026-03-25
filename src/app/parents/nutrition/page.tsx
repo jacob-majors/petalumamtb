@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Ride Nutrition" };
 export default function NutritionPage() {
   return (
     <div className="min-h-screen pt-16">
-      <div className="relative bg-gradient-to-b from-[#1a1a2e] to-[#111111] py-20">
+      <div className="relative bg-gradient-to-b from-[#1a1a2e] to-[#0E0A06] py-20">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <Link href="/parents" className="text-xs text-white/30 hover:text-white/60 mb-4 inline-flex items-center gap-1 transition-colors">← Parents Hub</Link>
           <p className="text-xs font-semibold text-[#a06bc4] uppercase tracking-widest mb-3">Fueling Performance</p>
@@ -18,7 +18,7 @@ export default function NutritionPage() {
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 space-y-8">
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-3">Before the Ride</h2>
             <p className="text-white/50 text-sm leading-relaxed mb-3">
               Eat a meal <strong className="text-white">1–2 hours before</strong> riding. Focus on foods
@@ -27,7 +27,7 @@ export default function NutritionPage() {
             </p>
             <div className="grid grid-cols-2 gap-2 mt-4">
               {["Oatmeal + banana", "Eggs + toast", "Yogurt + granola", "PB&J sandwich", "Rice + beans", "Pasta + protein"].map((food) => (
-                <div key={food} className="bg-[#111111] rounded-lg px-3 py-2 text-sm text-white/60 flex items-center gap-2">
+                <div key={food} className="bg-[#0E0A06] rounded-lg px-3 py-2 text-sm text-white/60 flex items-center gap-2">
                   <span className="w-1 h-1 bg-[#a06bc4] rounded-full" />{food}
                 </div>
               ))}
@@ -36,7 +36,7 @@ export default function NutritionPage() {
         </ScrollReveal>
 
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-3">During the Ride</h2>
             <p className="text-white/50 text-sm leading-relaxed mb-3">
               Coaches sometimes provide snacks as motivation on tough climbs, but supplies are limited.
@@ -44,7 +44,7 @@ export default function NutritionPage() {
             </p>
             <div className="grid grid-cols-2 gap-2 mt-4">
               {["Clif bars", "Trail mix", "Dates", "Bananas", "Energy chews", "Dried fruit"].map((food) => (
-                <div key={food} className="bg-[#111111] rounded-lg px-3 py-2 text-sm text-white/60 flex items-center gap-2">
+                <div key={food} className="bg-[#0E0A06] rounded-lg px-3 py-2 text-sm text-white/60 flex items-center gap-2">
                   <span className="w-1 h-1 bg-[#a06bc4] rounded-full" />{food}
                 </div>
               ))}
@@ -53,7 +53,7 @@ export default function NutritionPage() {
         </ScrollReveal>
 
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-3">Hydration</h2>
             <p className="text-white/50 text-sm leading-relaxed mb-3">
               Dehydration often hits without warning and causes bonking mid-ride. Pre-hydrate before showing

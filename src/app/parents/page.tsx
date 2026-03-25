@@ -21,7 +21,7 @@ export default function ParentsPage() {
   return (
     <div className="min-h-screen pt-16">
       {/* Header */}
-      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#111111] py-24 overflow-hidden">
+      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#0E0A06] py-24 overflow-hidden">
         <div className="absolute inset-0 opacity-5"
           style={{
             backgroundImage: `repeating-linear-gradient(45deg, #F5A623 0, #F5A623 1px, transparent 0, transparent 50%)`,
@@ -29,7 +29,7 @@ export default function ParentsPage() {
           }}
         />
         <div className="max-w-5xl mx-auto px-4 sm:px-6 relative z-10">
-          <p className="text-xs font-semibold text-[#F5A623] uppercase tracking-widest mb-3">For Families</p>
+          <p className="text-xs font-semibold text-[#F5A800] uppercase tracking-widest mb-3">For Families</p>
           <h1 className="text-4xl sm:text-6xl font-black text-white mb-5">Parents Hub</h1>
           <p className="text-lg text-white/50 max-w-2xl leading-relaxed">
             Everything you need to know about getting your kid on the team and supporting them through the season.
@@ -40,7 +40,7 @@ export default function ParentsPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-20">
         {/* Why section */}
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-3xl p-8 sm:p-12 mb-16">
+          <div className="bg-[#160A00] border border-white/5 rounded-3xl p-8 sm:p-12 mb-16">
             <h2 className="text-2xl font-black text-white mb-4">Why your kid should ride</h2>
             <p className="text-white/50 leading-relaxed mb-4">
               Mountain biking is one of the few lifetime sports that develops full-body fitness, mental toughness,
@@ -60,7 +60,7 @@ export default function ParentsPage() {
             <ScrollReveal key={s.href} delay={i * 70}>
               <Link
                 href={s.href}
-                className="group bg-[#1a1a1a] border border-white/5 hover:border-white/10 rounded-2xl p-6 flex flex-col gap-4 transition-all duration-200 h-full"
+                className="group bg-[#160A00] border border-white/5 hover:border-white/10 rounded-2xl p-6 flex flex-col gap-4 transition-all duration-200 h-full"
               >
                 <div
                   className="w-10 h-10 rounded-xl flex items-center justify-center transition-colors"
@@ -85,7 +85,7 @@ export default function ParentsPage() {
 
         {/* Register CTA */}
         <ScrollReveal>
-          <div className="mt-16 flex flex-col sm:flex-row items-center gap-6 bg-[#120a00] border border-[#D4830A]/30 rounded-2xl p-8">
+          <div className="mt-16 flex flex-col sm:flex-row items-center gap-6 bg-[#120a00] border border-[#E85D04]/30 rounded-2xl p-8">
             <div className="flex-1">
               <h3 className="font-black text-white text-xl mb-1">Ready to join?</h3>
               <p className="text-white/50 text-sm">
@@ -96,7 +96,7 @@ export default function ParentsPage() {
               href="https://docs.google.com/forms/d/e/1FAIpQLSdXI7AT6QFgUc59K8WGJBWyjWdfGnuEMqAFFqJB44u9pJ4e7w/viewform"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-shrink-0 px-6 py-3 bg-[#D4830A] hover:bg-[#F5A623] text-white font-bold rounded-xl transition-colors text-sm"
+              className="flex-shrink-0 px-6 py-3 bg-[#E85D04] hover:bg-[#F5A800] text-white font-bold rounded-xl transition-colors text-sm"
             >
               Register for 2025
             </a>

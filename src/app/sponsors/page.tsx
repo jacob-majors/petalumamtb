@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { db } from "@/lib/db";
+import { getDb } from "@/lib/db";
 import { sponsors } from "@/lib/schema";
 import { asc, desc } from "drizzle-orm";
 import ScrollReveal from "@/components/scroll-reveal";
@@ -32,7 +32,7 @@ export default async function SponsorsPage() {
   return (
     <div className="min-h-screen pt-16">
       {/* Header */}
-      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#111111] py-24 overflow-hidden">
+      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#0E0A06] py-24 overflow-hidden">
         <div className="absolute inset-0 opacity-5"
           style={{
             backgroundImage: `repeating-linear-gradient(45deg, #c4875a 0, #c4875a 1px, transparent 0, transparent 50%)`,
@@ -76,7 +76,7 @@ export default async function SponsorsPage() {
                         href={sponsor.websiteUrl ?? "#"}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group flex items-center gap-4 bg-[#1a1a1a] border border-white/5 hover:border-[#c4875a]/30 rounded-2xl p-5 transition-all duration-200"
+                        className="group flex items-center gap-4 bg-[#160A00] border border-white/5 hover:border-[#c4875a]/30 rounded-2xl p-5 transition-all duration-200"
                       >
                         {/* Logo placeholder */}
                         {sponsor.logoUrl ? (

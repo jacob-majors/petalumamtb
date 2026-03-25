@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Volunteering" };
 export default function VolunteeringPage() {
   return (
     <div className="min-h-screen pt-16">
-      <div className="relative bg-gradient-to-b from-[#1a0a0a] to-[#111111] py-20">
+      <div className="relative bg-gradient-to-b from-[#1a0a0a] to-[#0E0A06] py-20">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <Link href="/parents" className="text-xs text-white/30 hover:text-white/60 mb-4 inline-flex items-center gap-1 transition-colors">← Parents Hub</Link>
           <p className="text-xs font-semibold text-[#c45a5a] uppercase tracking-widest mb-3">Give Back</p>
@@ -18,7 +18,7 @@ export default function VolunteeringPage() {
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 space-y-8">
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-[#c45a5a]/20 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-[#c45a5a]/20 rounded-2xl p-6">
             <p className="text-white/60 text-sm leading-relaxed">
               Our coaches have trained, gotten certified, and ride every week entirely on their own time.
               The organization runs because passionate people show up. If you can give even a few hours a
@@ -48,7 +48,7 @@ export default function VolunteeringPage() {
           },
         ].map((role, i) => (
           <ScrollReveal key={role.title} delay={i * 80}>
-            <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+            <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
               <div className="flex items-start justify-between gap-3 mb-3">
                 <h2 className="font-black text-white text-lg">{role.title}</h2>
                 <span className="flex-shrink-0 text-xs text-white/30 bg-white/5 px-2 py-1 rounded-full">{role.time}</span>

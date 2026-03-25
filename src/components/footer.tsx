@@ -6,7 +6,7 @@ const LOGO_URL = "/logo.jpg";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0d0d0d] border-t border-white/5 mt-24">
+    <footer className="bg-[#0A0600] border-t border-white/5 mt-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Brand */}
@@ -23,7 +23,7 @@ export default function Footer() {
               </div>
               <div>
                 <div className="text-sm font-bold text-white">PETALUMA COMPOSITE</div>
-                <div className="text-[10px] text-[#F5A623] tracking-widest uppercase">Mountain Bike Team</div>
+                <div className="text-[10px] text-[#F5A800] tracking-widest uppercase">Mountain Bike Team</div>
               </div>
             </div>
             <p className="text-white/50 text-sm leading-relaxed">
@@ -42,7 +42,7 @@ export default function Footer() {
                   href={href}
                   target={href.startsWith("mailto") ? undefined : "_blank"}
                   rel={href.startsWith("mailto") ? undefined : "noopener noreferrer"}
-                  className="w-9 h-9 bg-white/5 hover:bg-[#D4830A] rounded-lg flex items-center justify-center transition-colors"
+                  className="w-9 h-9 bg-white/5 hover:bg-[#E85D04] rounded-lg flex items-center justify-center transition-colors"
                   aria-label={label}
                 >
                   <Icon className="w-4 h-4 text-white/70" />
@@ -84,7 +84,7 @@ export default function Footer() {
               href="https://docs.google.com/forms/d/e/1FAIpQLSdXI7AT6QFgUc59K8WGJBWyjWdfGnuEMqAFFqJB44u9pJ4e7w/viewform"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block px-5 py-2.5 bg-[#D4830A] hover:bg-[#F5A623] text-white text-sm font-semibold rounded-xl transition-colors"
+              className="inline-block px-5 py-2.5 bg-[#E85D04] hover:bg-[#F5A800] text-white text-sm font-semibold rounded-xl transition-colors"
             >
               Register for 2025
             </a>

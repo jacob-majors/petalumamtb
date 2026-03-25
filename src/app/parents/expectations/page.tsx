@@ -10,10 +10,10 @@ export const metadata: Metadata = {
 export default function ExpectationsPage() {
   return (
     <div className="min-h-screen pt-16">
-      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#111111] py-20">
+      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#0E0A06] py-20">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <Link href="/parents" className="text-xs text-white/30 hover:text-white/60 mb-4 inline-flex items-center gap-1 transition-colors">← Parents Hub</Link>
-          <p className="text-xs font-semibold text-[#F5A623] uppercase tracking-widest mb-3">Commitment</p>
+          <p className="text-xs font-semibold text-[#F5A800] uppercase tracking-widest mb-3">Commitment</p>
           <h1 className="text-4xl sm:text-5xl font-black text-white mb-4">Expectations</h1>
           <p className="text-white/50">What the season looks like and what we ask of riders and families.</p>
         </div>
@@ -21,7 +21,7 @@ export default function ExpectationsPage() {
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 space-y-8">
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-4">When is the season?</h2>
             <p className="text-white/50 text-sm leading-relaxed mb-3">
               The program runs <strong className="text-white">December through May</strong> with regular
@@ -35,9 +35,9 @@ export default function ExpectationsPage() {
                 { day: "Tuesday", time: "Optional", note: "Extra sessions" },
                 { day: "Thursday", time: "Optional", note: "Extra sessions" },
               ].map((s) => (
-                <div key={s.day} className="bg-[#111111] rounded-xl p-3">
+                <div key={s.day} className="bg-[#0E0A06] rounded-xl p-3">
                   <p className="font-bold text-white text-sm">{s.day}</p>
-                  <p className="text-[#F5A623] text-xs font-semibold">{s.time}</p>
+                  <p className="text-[#F5A800] text-xs font-semibold">{s.time}</p>
                   <p className="text-white/30 text-xs">{s.note}</p>
                 </div>
               ))}
@@ -46,7 +46,7 @@ export default function ExpectationsPage() {
         </ScrollReveal>
 
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-3">Racing</h2>
             <p className="text-white/50 text-sm leading-relaxed">
               The team attends <strong className="text-white">4 NorCal League races</strong> per season,
@@ -57,7 +57,7 @@ export default function ExpectationsPage() {
         </ScrollReveal>
 
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-3">Rider Commitment</h2>
             <p className="text-white/50 text-sm leading-relaxed mb-4">
               While fun-focused, the program expects meaningful participation. We ask that
@@ -73,7 +73,7 @@ export default function ExpectationsPage() {
         </ScrollReveal>
 
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-3">Family Responsibilities</h2>
             <ul className="space-y-2.5">
               {[
@@ -84,7 +84,7 @@ export default function ExpectationsPage() {
                 "Participate in trail maintenance days when possible",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-white/60">
-                  <span className="w-1.5 h-1.5 bg-[#F5A623] rounded-full mt-1.5 flex-shrink-0" />
+                  <span className="w-1.5 h-1.5 bg-[#F5A800] rounded-full mt-1.5 flex-shrink-0" />
                   {item}
                 </li>
               ))}

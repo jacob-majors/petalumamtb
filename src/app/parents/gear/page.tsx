@@ -37,7 +37,7 @@ const shops = [
 export default function GearPage() {
   return (
     <div className="min-h-screen pt-16">
-      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#111111] py-20">
+      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#0E0A06] py-20">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <Link href="/parents" className="text-xs text-white/30 hover:text-white/60 mb-4 inline-flex items-center gap-1 transition-colors">← Parents Hub</Link>
           <p className="text-xs font-semibold text-[#c4875a] uppercase tracking-widest mb-3">Equipment</p>
@@ -49,7 +49,7 @@ export default function GearPage() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 space-y-8">
         {/* Bike requirements */}
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-4">Bike Requirements</h2>
             <div className="space-y-4">
               {[
@@ -75,7 +75,7 @@ export default function GearPage() {
 
         {/* Required gear */}
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-4">Required Gear — Every Ride</h2>
             <ul className="grid sm:grid-cols-2 gap-2">
               {requiredGear.map((item) => (
@@ -90,7 +90,7 @@ export default function GearPage() {
 
         {/* Maintenance kit */}
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-2">Trail Maintenance Kit</h2>
             <p className="text-white/40 text-sm mb-4">
               We teach every rider to handle flats, broken chains, and drivetrain adjustments independently.
@@ -108,7 +108,7 @@ export default function GearPage() {
 
         {/* Local shops */}
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white text-lg mb-4">Local Bike Shops</h2>
             <div className="grid sm:grid-cols-2 gap-3">
               {shops.map((shop) => (
@@ -117,7 +117,7 @@ export default function GearPage() {
                   href={shop.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-[#111111] rounded-xl p-4 hover:bg-[#1a1a1a] transition-colors group"
+                  className="bg-[#0E0A06] rounded-xl p-4 hover:bg-[#160A00] transition-colors group"
                 >
                   <p className="font-bold text-white text-sm group-hover:text-[#c4875a] transition-colors">{shop.name}</p>
                   <p className="text-white/30 text-xs">{shop.location}</p>

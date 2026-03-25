@@ -20,12 +20,12 @@ const optionalFees = [
 export default function CostsPage() {
   return (
     <div className="min-h-screen pt-16">
-      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#111111] py-20 overflow-hidden">
+      <div className="relative bg-gradient-to-b from-[#1a0e00] to-[#0E0A06] py-20 overflow-hidden">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 relative z-10">
           <Link href="/parents" className="text-xs text-white/30 hover:text-white/60 mb-4 inline-flex items-center gap-1 transition-colors">
             ← Parents Hub
           </Link>
-          <p className="text-xs font-semibold text-[#F5A623] uppercase tracking-widest mb-3">Finances</p>
+          <p className="text-xs font-semibold text-[#F5A800] uppercase tracking-widest mb-3">Finances</p>
           <h1 className="text-4xl sm:text-5xl font-black text-white mb-4">Team Costs</h1>
           <p className="text-white/50">Full fee breakdown for the 2025 season.</p>
         </div>
@@ -34,7 +34,7 @@ export default function CostsPage() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-16 space-y-10">
         {/* Required */}
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl overflow-hidden">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl overflow-hidden">
             <div className="px-6 py-4 border-b border-white/5">
               <h2 className="font-black text-white">Required Fees</h2>
             </div>
@@ -45,9 +45,9 @@ export default function CostsPage() {
                   <span className="text-white font-bold flex-shrink-0">{fee.amount}</span>
                 </div>
               ))}
-              <div className="px-6 py-4 flex items-center justify-between gap-4 bg-[#D4830A]/10">
+              <div className="px-6 py-4 flex items-center justify-between gap-4 bg-[#E85D04]/10">
                 <p className="text-white font-bold">Subtotal</p>
-                <span className="text-[#F5A623] font-black text-lg">$310</span>
+                <span className="text-[#F5A800] font-black text-lg">$310</span>
               </div>
             </div>
           </div>
@@ -55,7 +55,7 @@ export default function CostsPage() {
 
         {/* Optional */}
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl overflow-hidden">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl overflow-hidden">
             <div className="px-6 py-4 border-b border-white/5">
               <h2 className="font-black text-white">Optional Racing Fees</h2>
             </div>
@@ -76,7 +76,7 @@ export default function CostsPage() {
 
         {/* Additional costs */}
         <ScrollReveal>
-          <div className="bg-[#1a1a1a] border border-white/5 rounded-2xl p-6">
+          <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6">
             <h2 className="font-black text-white mb-3">Additional Expenses</h2>
             <p className="text-white/50 text-sm leading-relaxed mb-3">
               The above totals exclude the cost of travel, food, bike, gear, and spirit wear.
@@ -84,7 +84,7 @@ export default function CostsPage() {
               down between siblings.
             </p>
             <p className="text-white/50 text-sm leading-relaxed">
-              See the <Link href="/parents/gear" className="text-[#F5A623] hover:underline">Bike & Gear</Link> guide
+              See the <Link href="/parents/gear" className="text-[#F5A800] hover:underline">Bike & Gear</Link> guide
               for what to buy and where to shop locally.
             </p>
           </div>
