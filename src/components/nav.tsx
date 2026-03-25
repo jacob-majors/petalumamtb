@@ -178,7 +178,7 @@ export default function Nav() {
             rel="noopener noreferrer"
             className="mt-4 block w-full text-center py-3 bg-[#E85D04] text-white font-semibold rounded-xl text-sm"
           >
-            Register for 2025
+            Register for 2026
           </a>
         </div>
       )}

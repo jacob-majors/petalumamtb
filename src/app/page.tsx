@@ -21,15 +21,15 @@ const values = [
 const highlights = [
   {
     title: "Join the Team",
-    desc: "Open to all Petaluma-area students in grades 6–12. No experience needed.",
+    desc: "Open to all Petaluma-area students in grades 6–12. No experience needed — just bring your bike and your stoke.",
     href: "https://docs.google.com/forms/d/e/1FAIpQLSdXI7AT6QFgUc59K8WGJBWyjWdfGnuEMqAFFqJB44u9pJ4e7w/viewform",
     external: true,
-    cta: "Register for 2025",
+    cta: "Register for 2026",
     accent: "#E85D04",
   },
   {
     title: "Season Schedule",
-    desc: "December through May. Wednesday & Saturday rides at Helen Putnam and Annadel.",
+    desc: "December through May. Wednesday & Saturday rides at Helen Putnam and Annadel State Park.",
     href: "/parents/calendar",
     external: false,
     cta: "View Calendar",
@@ -37,7 +37,7 @@ const highlights = [
   },
   {
     title: "What to Expect",
-    desc: "NICA-certified coaches, skill development, and 4 NorCal League races each season.",
+    desc: "NICA-certified coaches, progressive skill development, and 4 NorCal League races per season.",
     href: "/parents/expectations",
     external: false,
     cta: "Learn More",
@@ -51,63 +51,56 @@ export default function HomePage() {
 
       {/* ── HERO ── */}
       <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
-        {/* Sky */}
+        {/* Sky gradient */}
         <div className="absolute inset-0 bg-gradient-to-b from-[#200C00] via-[#160800] to-[#0E0A06]" />
 
         {/* Warm horizon glow */}
         <div className="absolute bottom-0 left-0 right-0 h-1/2
-          bg-gradient-to-t from-[#E85D04]/25 via-[#CC3B00]/10 to-transparent pointer-events-none" />
+          bg-gradient-to-t from-[#E85D04]/15 via-[#CC3B00]/6 to-transparent pointer-events-none" />
 
-        {/* Stars/grain */}
-        <div className="absolute inset-0 opacity-[0.025] pointer-events-none"
+        {/* Subtle dot grain */}
+        <div className="absolute inset-0 opacity-[0.018] pointer-events-none"
           style={{
             backgroundImage: `radial-gradient(circle, #F5A800 1px, transparent 1px)`,
             backgroundSize: "60px 60px",
           }}
         />
 
-        {/* Layered hills landscape */}
+        {/* Layered hills landscape — subtle */}
         <div className="absolute bottom-0 left-0 right-0 pointer-events-none">
           <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg"
             preserveAspectRatio="none" className="w-full"
-            style={{ display: "block", height: "clamp(160px, 35vw, 300px)" }}>
-            <defs>
-              <linearGradient id="horizonGlow" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="#F5A800" stopOpacity="0.2" />
-                <stop offset="100%" stopColor="#CC3B00" stopOpacity="0" />
-              </linearGradient>
-            </defs>
-            <rect x="0" y="0" width="1440" height="320" fill="url(#horizonGlow)" />
-            {/* Hill 5 — farthest, warm cream */}
+            style={{ display: "block", height: "clamp(140px, 30vw, 260px)" }}>
+            {/* Hill 5 — farthest */}
             <path d="M0,140 C200,80 400,60 600,100 C800,140 1000,70 1200,100 C1350,125 1420,90 1440,110 L1440,320 L0,320 Z"
-              fill="#CC3B00" opacity="0.3" />
+              fill="#CC3B00" opacity="0.18" />
             {/* Hill 4 */}
             <path d="M0,165 C180,110 360,90 560,135 C760,180 940,105 1140,135 C1300,160 1400,120 1440,140 L1440,320 L0,320 Z"
-              fill="#A02800" opacity="0.45" />
+              fill="#A02800" opacity="0.32" />
             {/* Hill 3 */}
             <path d="M0,190 C140,145 300,125 480,165 C660,205 840,140 1040,168 C1200,192 1360,155 1440,172 L1440,320 L0,320 Z"
-              fill="#7A3010" opacity="0.65" />
+              fill="#7A3010" opacity="0.5" />
             {/* Hill 2 */}
             <path d="M0,220 C120,180 280,162 440,200 C600,238 780,175 960,205 C1120,232 1280,190 1440,210 L1440,320 L0,320 Z"
-              fill="#5A2008" />
+              fill="#5A2008" opacity="0.8" />
             {/* Hill 1 — foreground */}
             <path d="M0,258 C100,225 240,210 400,245 C560,280 720,228 900,252 C1080,276 1260,238 1440,258 L1440,320 L0,320 Z"
               fill="#3D1500" />
-            {/* Vineyard rows on foreground hill */}
-            {Array.from({ length: 28 }).map((_, i) => (
+            {/* Vineyard rows — subtle */}
+            {Array.from({ length: 22 }).map((_, i) => (
               <line key={i}
-                x1={i * 52} y1="268"
-                x2={i * 52 - 36} y2="320"
-                stroke="#2A0E00" strokeWidth="1.5" opacity="0.6"
+                x1={i * 66} y1="268"
+                x2={i * 66 - 30} y2="320"
+                stroke="#2A0E00" strokeWidth="1" opacity="0.35"
               />
             ))}
             {/* Oak trees on mid hills */}
             {[160, 420, 700, 980, 1240].map((x, i) => (
-              <g key={i} transform={`translate(${x}, ${190 + (i % 2) * 15})`}>
-                <rect x="-2" y="12" width="4" height="22" fill="#2A1000" opacity="0.8" />
-                <ellipse cx="0" cy="8" rx="16" ry="13" fill="#2A1000" opacity="0.8" />
-                <ellipse cx="-9" cy="13" rx="11" ry="9" fill="#2A1000" opacity="0.8" />
-                <ellipse cx="9" cy="13" rx="11" ry="9" fill="#2A1000" opacity="0.8" />
+              <g key={i} transform={`translate(${x}, ${192 + (i % 2) * 14})`}>
+                <rect x="-2" y="12" width="4" height="20" fill="#2A1000" opacity="0.6" />
+                <ellipse cx="0" cy="8" rx="15" ry="12" fill="#2A1000" opacity="0.6" />
+                <ellipse cx="-8" cy="13" rx="10" ry="8" fill="#2A1000" opacity="0.6" />
+                <ellipse cx="8" cy="13" rx="10" ry="8" fill="#2A1000" opacity="0.6" />
               </g>
             ))}
           </svg>
@@ -115,8 +108,8 @@ export default function HomePage() {
 
         {/* Rooster silhouette */}
         <div className="absolute pointer-events-none"
-          style={{ bottom: "clamp(100px,22vw,200px)", left: "clamp(16px,6vw,80px)", opacity: 0.7 }}>
-          <svg viewBox="0 0 90 130" style={{ width: "clamp(44px,8vw,75px)", height: "auto" }} fill="#1A0800">
+          style={{ bottom: "clamp(90px,20vw,180px)", left: "clamp(16px,6vw,80px)", opacity: 0.5 }}>
+          <svg viewBox="0 0 90 130" style={{ width: "clamp(38px,7vw,65px)", height: "auto" }} fill="#1A0800">
             <ellipse cx="45" cy="90" rx="24" ry="30" />
             <circle cx="45" cy="47" r="16" />
             <path d="M36,34 L40,20 L44,31 L48,17 L52,30 L56,22 L53,35 Z" />
@@ -128,19 +121,13 @@ export default function HomePage() {
 
         {/* Hero text */}
         <div className="relative z-10 max-w-4xl mx-auto px-5 text-center"
-          style={{ paddingBottom: "clamp(140px,28vw,260px)" }}>
+          style={{ paddingBottom: "clamp(130px,26vw,240px)" }}>
 
           <div className="inline-flex items-center gap-2 px-3 py-1.5
             bg-[#E85D04]/15 border border-[#E85D04]/35 rounded-full
             text-[10px] sm:text-xs font-bold text-[#F5A800] uppercase tracking-widest mb-5 sm:mb-7">
             <span className="w-1.5 h-1.5 bg-[#E85D04] rounded-full animate-pulse" />
-            2025 Season Open
-          </div>
-
-          <div className="flex justify-center mb-4 sm:mb-5">
-            <div className="relative w-16 h-16 sm:w-24 sm:h-24 drop-shadow-2xl">
-              <Image src="/logo.jpg" alt="P-Town Hot Wings" fill className="object-contain rounded-2xl" />
-            </div>
+            NorCal League · Repack Region
           </div>
 
           <h1 className="text-[clamp(2.2rem,9vw,5.5rem)] font-black text-white leading-[1.05] tracking-tight mb-3 sm:mb-4">
@@ -150,11 +137,11 @@ export default function HomePage() {
             </span>
           </h1>
 
-          <p className="text-sm sm:text-base text-white/50 max-w-sm sm:max-w-md mx-auto leading-relaxed mb-2">
-            Youth mountain biking · Grades 6–12 · NorCal League / NICA
+          <p className="text-sm sm:text-base text-white/55 max-w-sm sm:max-w-md mx-auto leading-relaxed mb-2">
+            Youth mountain biking · Grades 6–12 · Petaluma, CA
           </p>
-          <p className="text-xs sm:text-sm text-[#F5A800]/65 font-semibold italic mb-7 sm:mb-9">
-            Proudly sponsored by P-Town Hot Wings — Petaluma&apos;s Spicy Best
+          <p className="text-xs sm:text-sm text-[#F5A800]/60 font-semibold mb-7 sm:mb-9">
+            P-Town Hot Wings · #morekidsonbikes
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3 justify-center max-w-sm sm:max-w-none mx-auto">
@@ -163,7 +150,7 @@ export default function HomePage() {
               className="group flex items-center justify-center gap-2 px-6 py-3.5
                 bg-[#E85D04] hover:bg-[#F5A800] text-white font-bold rounded-2xl
                 transition-all text-sm shadow-lg shadow-[#E85D04]/30 active:scale-[0.97]">
-              Register for 2025
+              Register for 2026
               <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
             </a>
             <Link href="/about"
@@ -176,7 +163,7 @@ export default function HomePage() {
         </div>
 
         <div className="absolute z-10 left-1/2 -translate-x-1/2 text-white/25 animate-bounce"
-          style={{ bottom: "clamp(145px,25vw,220px)" }}>
+          style={{ bottom: "clamp(130px,23vw,200px)" }}>
           <ChevronDown className="w-5 h-5" />
         </div>
       </section>
@@ -207,10 +194,11 @@ export default function HomePage() {
               <p className="text-white/50 leading-relaxed mb-4 text-sm sm:text-base">
                 Founded in 2004 as a small bike club at Casa Grande High School, Petaluma Composite
                 has grown into a full NICA-affiliated team competing in the NorCal League&apos;s Repack Region.
+                We&apos;re also known as the P-Town Hot Wings — and we ride just as hard as the name suggests.
               </p>
               <p className="text-white/50 leading-relaxed mb-6 sm:mb-8 text-sm sm:text-base">
                 We believe mountain biking builds resilience, focus, and friendships that last a lifetime.
-                Every rider — regardless of ability — has a place on this team.
+                Every rider — regardless of ability or experience — has a place on this team.
               </p>
               <Link href="/about"
                 className="inline-flex items-center gap-2 text-[#F5A800] font-semibold text-sm hover:gap-3 transition-all">
@@ -237,7 +225,7 @@ export default function HomePage() {
       </section>
 
       {/* ── HILLS DIVIDER ── */}
-      <Hills className="h-[70px] sm:h-[110px]" />
+      <Hills className="h-[60px] sm:h-[90px]" />
 
       {/* ── HIGHLIGHTS ── */}
       <section className="bg-[#160A00] py-12 sm:py-20">
@@ -279,8 +267,28 @@ export default function HomePage() {
 
       {/* ── HILLS (flipped) ── */}
       <div className="bg-[#160A00]">
-        <Hills flip className="h-[70px] sm:h-[110px]" />
+        <Hills flip className="h-[60px] sm:h-[90px]" />
       </div>
+
+      {/* ── ABOUT SNIPPET ── */}
+      <ScrollReveal>
+        <section className="px-4 sm:px-6 py-14 sm:py-20 max-w-4xl mx-auto">
+          <div className="grid sm:grid-cols-3 gap-6">
+            <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6 hover:border-[#E85D04]/20 transition-colors">
+              <div className="text-[#E85D04] font-black text-3xl mb-1">NICA</div>
+              <p className="text-white/50 text-sm leading-relaxed">All coaches are NICA-certified. We follow the National Interscholastic Cycling Association&apos;s best practices for safe, inclusive youth racing.</p>
+            </div>
+            <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6 hover:border-[#E85D04]/20 transition-colors">
+              <div className="text-[#F5A800] font-black text-3xl mb-1">Repack</div>
+              <p className="text-white/50 text-sm leading-relaxed">We compete in the NorCal League&apos;s Repack Region — home of some of the best MTB trails in the country, right in our backyard.</p>
+            </div>
+            <div className="bg-[#160A00] border border-white/5 rounded-2xl p-6 hover:border-[#E85D04]/20 transition-colors">
+              <div className="text-[#F2C078] font-black text-3xl mb-1">Trails</div>
+              <p className="text-white/50 text-sm leading-relaxed">Helen Putnam, Annadel, and beyond. We ride and steward the local trails we love, giving back to the community that hosts us.</p>
+            </div>
+          </div>
+        </section>
+      </ScrollReveal>
 
       {/* ── CTA BANNER ── */}
       <ScrollReveal>
@@ -288,28 +296,24 @@ export default function HomePage() {
           <div className="relative rounded-3xl overflow-hidden">
             <div className="absolute inset-0 bg-gradient-to-br from-[#A02800] via-[#E85D04] to-[#F5A800]" />
             {/* Vineyard line overlay */}
-            <svg className="absolute inset-0 w-full h-full opacity-[0.08]" preserveAspectRatio="none"
+            <svg className="absolute inset-0 w-full h-full opacity-[0.06]" preserveAspectRatio="none"
               viewBox="0 0 400 200">
               {Array.from({ length: 22 }).map((_, i) => (
                 <line key={i} x1={i * 20} y1="0" x2={i * 20 - 50} y2="200" stroke="#fff" strokeWidth="1.5" />
               ))}
             </svg>
             {/* Rolling hill bottom */}
-            <svg className="absolute bottom-0 left-0 right-0 w-full opacity-25" viewBox="0 0 400 50"
+            <svg className="absolute bottom-0 left-0 right-0 w-full opacity-20" viewBox="0 0 400 50"
               preserveAspectRatio="none">
               <path d="M0,20 C80,5 160,0 240,18 C320,36 360,12 400,22 L400,50 L0,50 Z" fill="#3D1500" />
             </svg>
 
             <div className="relative z-10 text-center px-5 py-10 sm:py-14">
-              <div className="flex justify-center mb-4 sm:mb-5">
-                <div className="relative w-14 h-14 sm:w-20 sm:h-20">
-                  <Image src="/logo.jpg" alt="Logo" fill className="object-contain rounded-xl drop-shadow-2xl" />
-                </div>
-              </div>
               <h2 className="text-2xl sm:text-4xl font-black text-white mb-2">#morekidsonbikes</h2>
-              <p className="text-white/80 text-sm sm:text-base mb-6 sm:mb-8 max-w-xs sm:max-w-sm mx-auto">
-                Registration open for 2025. Grades 6–12 welcome.
+              <p className="text-white/80 text-sm sm:text-base mb-1 max-w-xs sm:max-w-sm mx-auto">
+                Registration open for the 2026 season.
               </p>
+              <p className="text-white/60 text-xs sm:text-sm mb-6 sm:mb-8">Grades 6–12 welcome. No experience needed.</p>
               <a href="https://docs.google.com/forms/d/e/1FAIpQLSdXI7AT6QFgUc59K8WGJBWyjWdfGnuEMqAFFqJB44u9pJ4e7w/viewform"
                 target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5

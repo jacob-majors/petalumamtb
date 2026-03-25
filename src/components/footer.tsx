@@ -78,7 +78,7 @@ export default function Footer() {
           <div>
             <h3 className="text-xs font-semibold text-white/30 uppercase tracking-widest mb-4">Get Involved</h3>
             <p className="text-sm text-white/50 mb-4 leading-relaxed">
-              Riders in grades 6–12 are welcome. Register now for the 2025 season.
+              Riders in grades 6–12 are welcome. Register now for the 2026 season.
             </p>
             <a
               href="https://docs.google.com/forms/d/e/1FAIpQLSdXI7AT6QFgUc59K8WGJBWyjWdfGnuEMqAFFqJB44u9pJ4e7w/viewform"
@@ -86,7 +86,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="inline-block px-5 py-2.5 bg-[#E85D04] hover:bg-[#F5A800] text-white text-sm font-semibold rounded-xl transition-colors"
             >
-              Register for 2025
+              Register for 2026
             </a>
             <div className="mt-6">
               <h3 className="text-xs font-semibold text-white/30 uppercase tracking-widest mb-3">Contact</h3>

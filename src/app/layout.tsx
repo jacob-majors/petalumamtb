@@ -19,6 +19,10 @@ export const metadata: Metadata = {
     default: "Petaluma Composite MTB Team",
     template: "%s | Petaluma Composite MTB",
   },
+  icons: {
+    icon: "/logo.jpg",
+    apple: "/logo.jpg",
+  },
   description:
     "Youth mountain bike team for students grades 6–12 in Petaluma, CA. Building strong body, mind, character and community through inclusive interscholastic cycling.",
   keywords: ["mountain bike", "Petaluma", "youth", "NICA", "NorCal", "MTB", "cycling"],
