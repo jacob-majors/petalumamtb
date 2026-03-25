@@ -121,7 +121,7 @@ export default function HomePage() {
 
         {/* Hero text */}
         <div className="relative z-10 max-w-4xl mx-auto px-5 text-center"
-          style={{ paddingBottom: "clamp(130px,26vw,240px)" }}>
+          style={{ paddingBottom: "clamp(160px,32vw,280px)" }}>
 
           <div className="inline-flex items-center gap-2 px-3 py-1.5
             bg-[#E85D04]/15 border border-[#E85D04]/35 rounded-full
@@ -163,7 +163,7 @@ export default function HomePage() {
         </div>
 
         <div className="absolute z-10 left-1/2 -translate-x-1/2 text-white/25 animate-bounce"
-          style={{ bottom: "clamp(130px,23vw,200px)" }}>
+          style={{ bottom: "clamp(155px,30vw,265px)" }}>
           <ChevronDown className="w-5 h-5" />
         </div>
       </section>
